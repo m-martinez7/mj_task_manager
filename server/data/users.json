@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@example.com",
+    "password": "$2a$10$8K1p/9H6E3V5X7Y9Z2W4Q1R3T5U7V9X2Y4Z6A8B0C2D4E6F8G0H2J4K6L8M0N2O4P6Q8R0S2T4U6V8W0X2Y4Z6a8b0c2d4e6f8g0h2i4j6k8l0m2n4o6p8q0r2s4t6u8v0w2x4y6z8"
+  },
+  {
+    "id": 2,
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "$2b$10$7QW2RIRL/xLOB2CxxINuXeYOzvaOYXgWVM.b/yrzqYbA50L70yDwi",
+    "createdAt": "2026-02-26T00:18:25.743Z"
+  },
+  {
+    "id": 3,
+    "username": "papitasrosa",
+    "email": "icynwest@gmail.com",
+    "password": "$2b$10$Tq79OieMThIT767h1cxRhejshTW/2uoCFZq9y4jIUNkNKiNGAdlmu",
+    "createdAt": "2026-02-26T00:19:40.601Z"
+  },
+  {
+    "id": 4,
+    "username": "testuser2",
+    "email": "test2@example.com",
+    "password": "$2b$10$TVpvV4NQetQSJI6C3qNUAOMBy/UQ/47gq33BMrEAbyytuQ/MsKv4u",
+    "createdAt": "2026-02-26T00:24:15.327Z"
+  }
+]
